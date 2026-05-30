@@ -1,0 +1,63 @@
+/* main.css - Custom Styles (Premium Production Tier) */
+body { 
+    font-family: 'Inter', sans-serif; 
+    background-color: #fafafa; /* midnight-50 or very light gray */
+}
+
+/* Scrollbar styling for a native premium macOS look */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #d4d4d8; /* midnight-300 */
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #a1a1aa; /* midnight-400 */
+}
+
+/* Glassmorphism effects */
+.glass-effect {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-sidebar {
+    /* Midnight / Zinc palette */
+    background: #09090b; /* midnight-950 */
+    color: white;
+}
+
+/* Smooth transitions */
+.transition-all {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+}
+
+/* Custom shadow for cards */
+.shadow-premium {
+    box-shadow: 0 4px 24px -2px rgba(0, 0, 0, 0.03), 0 0 1px rgba(0,0,0,0.05);
+}
+
+.shadow-premium-hover {
+    box-shadow: 0 12px 32px -4px rgba(0, 0, 0, 0.08), 0 0 1px rgba(0,0,0,0.05);
+}
+
+/* Inputs and Forms Focus Ring */
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.2); /* brand-600 with opacity */
+    border-color: #7c3aed !important;
+}
+
+/* Better table row hovers */
+.table-row-hover:hover {
+    background-color: #f4f4f5; /* midnight-100 */
+}
